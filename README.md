@@ -29,3 +29,4 @@ venv\Scripts\activate
 Install dependencies:
 
 pip install -r requirements.txt
+Project created as part of Agritech Data Engineering training.
